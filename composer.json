@@ -3,11 +3,19 @@
     "description": "Export Filament tables to CSV, XLSX and PDF with preview and print support.",
     "type": "library",
     "license": "MIT",
-    "keywords": ["filament", "export", "csv", "xlsx", "pdf", "laravel", "livewire"],
+    "keywords": [
+        "filament",
+        "export",
+        "csv",
+        "xlsx",
+        "pdf",
+        "laravel",
+        "livewire"
+    ],
     "require": {
-        "php": "^8.2",
+        "php": "^8.3",
         "barryvdh/laravel-dompdf": "^3.0",
-        "filament/filament": "^5.0",
+        "filament/filament": "^6.0",
         "spatie/laravel-package-tools": "^1.13",
         "spatie/simple-excel": "^3.0"
     },
