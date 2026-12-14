@@ -370,7 +370,7 @@ trait HasTableDataExport
                 ->paginator($paginator)
                 ->uniqueActionId($this->getUniqueActionId())
                 ->afterStateUpdated($updateTableView)
-                ->reactive();
+                ->live();
         }
 
         return $schema;
